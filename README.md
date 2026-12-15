@@ -48,4 +48,4 @@ Skills for Claude that I build and use in my own work.
 
 ### 📫 Find me
 
-💼 [LinkedIn](https://www.linkedin.com/in/victoriacarbonellsanchez/) · 🌐 [Interactive CV](https://victoriacarbonell.github.io) · 📄 [CV (PDF)](https://victoriacarbonell.github.io/cv-victoria-carbonell-en.pdf)
+💼 [LinkedIn](https://www.linkedin.com/in/victoriacarbonellsanchez/) · 🌐 [Portfolio](https://victoriacarbonell.github.io) · 📄 [CV (PDF)](https://victoriacarbonell.github.io/cv-victoria-carbonell-en.pdf)
