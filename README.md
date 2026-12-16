@@ -22,7 +22,7 @@
 Servers that let Claude and other AI assistants work with my own tools.
 
 - **[Mendeley](https://github.com/victoriacarbonell/mendeley-mcp-connector)**: search your reference library, add references by DOI or by hand, organise folders, attach PDFs and export BibTeX. Ten tools, none of which can delete anything. Tested with Claude Desktop and real libraries.<br>`Python` `OAuth` · ✅ v0.1.0 released
-- **[Garmin](https://github.com/victoriacarbonell/garmin-mcp-connector)**: personal, read-only access to my own Garmin Connect data through the official API: activities, sleep, HRV and more. Deployed on Vercel and in use from Claude on the web and on mobile, and you can run your own instance.<br>`Python` `OAuth` `Docker` `Vercel` · ✅ ready to use
+- **[Garmin](https://github.com/victoriacarbonell/garmin-mcp-connector)**: personal, read-only access to my own Garmin Connect data through the official API: activities, sleep, HRV and more. Deployed on Vercel and in use from Claude on the web and on mobile. You can fork it and deploy your own copy on Vercel's free plan.<br>`Python` `OAuth` `Docker` `Vercel` · ✅ ready to use
 
 #### 🧠 [Claude skills](https://github.com/victoriacarbonell/claude-skills)
 
