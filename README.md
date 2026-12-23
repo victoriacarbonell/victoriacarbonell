@@ -25,8 +25,9 @@
 
 #### 🧪 Other projects
 
-- 🎄 **[Xmas Lottery Tracker](https://github.com/victoriacarbonell/xmas-lottery-tracker)**: tracks shared Christmas lottery tickets, who paid and who owes. Offline, no server. [Live demo](https://xmas-lottery-tracker.vercel.app)<br>`JavaScript` `PWA` `IndexedDB` · ✅ ready to use
+- 🎟️ **[Mis loterías](https://github.com/victoriacarbonell/lottery-tracker)**: tracks the lottery tickets I share all year round, from the Christmas Lottery to Euromillones, and who owes whom. Data stays on the phone, with an optional encrypted copy. [Live demo](https://xmas-lottery-tracker.vercel.app)<br>`JavaScript` `PWA` `IndexedDB` · ✅ ready to use
 - 🥗 **[NutriApp](https://github.com/victoriacarbonell/nutri-app)**: calorie and nutrition tracker with AI photo analysis and barcode scanning.<br>`React` `TypeScript` `PostgreSQL` · 🚧 work in progress
+- 🔬 **[Bachelor's thesis](https://victoriacarbonell.github.io/inspection-app/)**: web app that automates the inspections of an ISO 17025 testing laboratory. Graded with honours (*Matrícula de Honor*).<br>`Flask` `Streamlit` `MySQL` `Azure` · 🎓 university project
 - 📷 **[Machine vision part inspection](https://github.com/victoriacarbonell/machine-vision-part-inspection)**: classifies mechanical parts in real time with an industrial camera and rule-based computer vision.<br>`C#` `OpenCV` · 🎓 university project
 
 ### 🧰 Stack
@@ -35,6 +36,7 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org)
 [![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com)
+[![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02LjUgMTlhNC41IDQuNSAwIDAgMS0uNi04Ljk2QTYgNiAwIDAgMSAxNy42IDguNiA1LjIgNS4yIDAgMCAxIDE4IDE5SDYuNXoiLz48L3N2Zz4=)](https://azure.microsoft.com)
 [![LLMs](https://img.shields.io/badge/LLMs-D97757?style=flat&logo=claude&logoColor=white)](https://www.anthropic.com/claude)
 [![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
 
