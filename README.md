@@ -15,20 +15,21 @@
 
 #### 📦 Odoo
 
-- **[Logistics Control Dashboard](https://victoriacarbonell.github.io/logistics-control-dashboard/)**: Odoo 18 module with receipts, deliveries, stock and on-time performance on one screen, where every figure opens its records.<br>`Python` `OWL` · 🛒 coming soon to the Odoo App Store
+- **[Logistics Control Dashboard](https://victoriacarbonell.github.io/logistics-control-dashboard/)**: Odoo 18 module with receipts, deliveries, stock and on-time performance on one screen, where every figure opens its records.<br>`Python` `OWL` · 🚧 work in progress
 
 #### 🤖 AI and MCP
 
 - **[Mendeley MCP connector](https://github.com/victoriacarbonell/mendeley-mcp-connector)**: lets Claude search and organise your Mendeley library, add references by DOI, attach PDFs and export BibTeX.<br>`Python` `OAuth` · ✅ v0.1.0 released
 - **[Garmin MCP connector](https://github.com/victoriacarbonell/garmin-mcp-connector)**: read-only access to my own Garmin data from Claude, deployed on Vercel. Fork it to run your own.<br>`Python` `OAuth` `Docker` `Vercel` · ✅ ready to use
-- **[Claude skills](https://github.com/victoriacarbonell/claude-skills)**: skills I build and use in my own work, from study guides to routing tasks to cheaper models.
+- **[Claude skills](https://github.com/victoriacarbonell/claude-skills)**: skills I build and use in my own work, from study guides to routing tasks to cheaper models.<br>`Claude Code` `Markdown` · ✅ ready to use
 
 #### 🧪 Other projects
 
-- 🎟️ **[Mis loterías (My Lotteries)](https://github.com/victoriacarbonell/lottery-tracker)**: tracks the lottery tickets I share all year round, from the Christmas Lottery to Euromillones, and who owes whom. Data stays on the phone, with an optional encrypted copy. [Live demo](https://my-lottery-tracker.vercel.app/)<br>`JavaScript` `PWA` `IndexedDB` · ✅ ready to use
-- 🥗 **[NutriApp](https://github.com/victoriacarbonell/nutri-app)**: calorie and nutrition tracker with AI photo analysis and barcode scanning.<br>`React` `TypeScript` `PostgreSQL` · 🚧 work in progress
-- 🔬 **[Bachelor's thesis](https://victoriacarbonell.github.io/inspection-app/)**: web app that automates the inspections of an ISO 17025 testing laboratory. Graded with honours (*Matrícula de Honor*).<br>`Flask` `Streamlit` `MySQL` `Azure` · 🎓 university project
-- 📷 **[Machine vision part inspection](https://github.com/victoriacarbonell/machine-vision-part-inspection)**: classifies mechanical parts in real time with an industrial camera and rule-based computer vision.<br>`C#` `OpenCV` · 🎓 university project
+- **[Mis loterías (My Lotteries)](https://github.com/victoriacarbonell/lottery-tracker)**: tracks the lottery tickets I share all year round, from the Christmas Lottery to Euromillones, and who owes whom. Data stays on the phone, with an optional encrypted copy online. [Live demo](https://my-lottery-tracker.vercel.app/)<br>`JavaScript` `PWA` `IndexedDB` · ✅ ready to use
+- **[My Places](https://github.com/victoriacarbonell/my-places)**: saves the places people recommend to me and finds them on a map, with plans, shared lists and optional cloud sync. [Live demo](https://my-places.vercel.app)<br>`JavaScript` `PWA` `Leaflet` `Supabase` · ✅ ready to use
+- **[NutriApp](https://github.com/victoriacarbonell/nutri-app)**: calorie and nutrition tracker with AI photo analysis and barcode scanning.<br>`React` `TypeScript` `PostgreSQL` · 🚧 work in progress
+- **[Bachelor's thesis](https://victoriacarbonell.github.io/inspection-app/)**: web app that automates the inspections of an ISO 17025 testing laboratory. Graded with honours (*Matrícula de Honor*).<br>`Flask` `Streamlit` `MySQL` `Azure` · 🎓 university project
+- **[Machine vision part inspection](https://github.com/victoriacarbonell/machine-vision-part-inspection)**: classifies mechanical parts in real time with an industrial camera and rule-based computer vision.<br>`C#` `OpenCV` · 🎓 university project
 
 ### 🧰 Stack
 
