@@ -26,7 +26,7 @@
 #### 🧪 Other projects
 
 - **[Mis loterías (My Lotteries)](https://github.com/victoriacarbonell/lottery-tracker)**: tracks the lottery tickets I share all year round, from the Christmas Lottery to Euromillones, and who owes whom. Data stays on the phone, with an optional encrypted copy online. [Live demo](https://my-lottery-tracker.vercel.app/)<br>`JavaScript` `PWA` `IndexedDB` · ✅ ready to use
-- **[My Places](https://github.com/victoriacarbonell/my-places)**: saves the places people recommend to me and finds them on a map, with plans, shared lists and optional cloud sync. [Live demo](https://my-places.vercel.app)<br>`JavaScript` `PWA` `Leaflet` `Supabase` · ✅ ready to use
+- **[My Places](https://my-places.vercel.app)**: saves the places people recommend to me and finds them on a map, with plans, shared lists and optional cloud sync.<br>`JavaScript` `PWA` `Leaflet` `Supabase` · ✅ ready to use
 - **[NutriApp](https://github.com/victoriacarbonell/nutri-app)**: calorie and nutrition tracker with AI photo analysis and barcode scanning.<br>`React` `TypeScript` `PostgreSQL` · 🚧 work in progress
 - **[Bachelor's thesis](https://victoriacarbonell.github.io/inspection-app/)**: web app that automates the inspections of an ISO 17025 testing laboratory. Graded with honours (*Matrícula de Honor*).<br>`Flask` `Streamlit` `MySQL` `Azure` · 🎓 university project
 - **[Machine vision part inspection](https://github.com/victoriacarbonell/machine-vision-part-inspection)**: classifies mechanical parts in real time with an industrial camera and rule-based computer vision.<br>`C#` `OpenCV` · 🎓 university project
