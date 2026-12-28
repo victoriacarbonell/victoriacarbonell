@@ -7,8 +7,7 @@
 ### 🔭 Currently
 
 - 🔌 Integrating Odoo with AI assistants via MCP
-- 🛠️ Building MCP connectors and Claude skills for my own work and studies
-- 📚 Learning about LLMs, agents and Claude through Anthropic Academy
+- 🛠️ Building MCP connectors and Claude skills for my own work and studies, and learning about LLMs and agents along the way
 - 🎓 Master's in Industrial Engineering at UPCT (Cartagena, Spain)
 
 ### 🚀 Projects
