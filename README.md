@@ -20,7 +20,7 @@
 #### 🤖 AI and MCP
 
 - **[Mendeley MCP connector](https://github.com/victoriacarbonell/mendeley-mcp-connector)**: lets Claude search and organise your Mendeley library, add references by DOI, attach PDFs and export BibTeX.<br>`Python` `OAuth` · ✅ v0.1.0 released
-- **[Garmin MCP connector](https://github.com/victoriacarbonell/garmin-mcp-connector)**: read-only access to my own Garmin data from Claude, deployed on Vercel. Fork it to run your own.<br>`Python` `OAuth` `Docker` `Vercel` · ✅ ready to use
+- **[Garmin MCP connector](https://github.com/victoriacarbonell/garmin-mcp-connector)**: read-only access to my own Garmin data from Claude, deployed on Vercel. Fork it to run your own.<br>`Python` `OAuth` `Docker` `Vercel` · ✅ v0.2.1 released
 - **[Claude skills](https://github.com/victoriacarbonell/claude-skills)**: skills I build and use in my own work, from study guides to routing tasks to cheaper models.<br>`Claude Code` `Markdown` · ✅ ready to use
 
 #### 🧪 Other projects
